@@ -22,11 +22,11 @@
     <link rel="preload" href="fonts/zhonghuaxinhuo-subset-v3.woff2?v=20260908-lovenote" as="font" type="font/woff2" crossorigin>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet" media="print" onload="this.media='all'">
     <link rel="stylesheet" href="styles.css?v=20261109-note-art">
     <link rel="stylesheet" href="community.css?v=20261221">
     <script src="/club/referrals.js" defer></script>
-    <script src="/club/invitation.js" defer></script>
+    <script src="/club/invitation.js?v=2bcd523a34b9" defer></script>
 </head>
 <body>
     <div class="page-progress" aria-hidden="true">
@@ -173,7 +173,19 @@
                 </div>
                 <div class="community-gallery" role="region" aria-label="群友作品与交流会" aria-roledescription="轮播">
                 <div class="community-slides" aria-live="polite" aria-atomic="false">
-                <figure class="community-work" data-community-slide>
+                <figure class="community-work community-work-qr" data-community-slide data-invite-group data-group="九" data-number="9" data-expires="2026-12-28">
+                    <a href="/club/assets/wechat-group-09-20261221.png" data-group-url data-join-action class="community-work-link" target="_blank" rel="noopener noreferrer">
+                        <img data-group-image src="/club/assets/wechat-group-09-20261221.png" alt="Renee AI交流九群微信群二维码" width="720" height="1094" decoding="async">
+                    </a>
+                    <figcaption>
+                        <p class="community-work-label">Renee AI交流</p>
+                        <h3>微信九群</h3>
+                        <p>12月28日前有效</p>
+                        <a href="/club/assets/wechat-group-09-20261221.png" data-group-url data-join-action download>保存群二维码 ↓</a>
+                        <a style="margin-inline-start:1.25em" href="/club/assets/Renee数字名片.png" data-contact data-join-action target="_blank" rel="noopener noreferrer">联系 Renee ↗</a>
+                    </figcaption>
+                </figure>
+                <figure class="community-work" data-community-slide hidden>
                     <a href="https://renezhang.fun/club/#speakers" class="community-work-link">
                         <img src="/images/community/theater-seat-view.png" alt="卷卷在行业交流会演示的剧院选座视角，包含舞台、栏杆和座席" width="1584" height="848" loading="lazy" decoding="async">
                     </a>
@@ -217,17 +229,6 @@
                         <a href="https://renezhang.fun/club/#screening">看交流会回放 ↗</a>
                     </figcaption>
                 </figure>
-                <figure class="community-work community-work-qr" data-community-slide hidden>
-                    <a href="/club/assets/Renee数字名片.png" data-join-action class="community-work-link" target="_blank" rel="noopener noreferrer">
-                        <img src="/club/assets/Renee数字名片.png" alt="Renee 微信联系名片" width="720" height="1094" loading="lazy" decoding="async">
-                    </a>
-                    <figcaption>
-                        <p class="community-work-label">Renee AI交流</p>
-                        <h3>联系 Renee 入群</h3>
-                        <p>加微信时请备注「群友小镇」</p>
-                        <a href="/club/assets/Renee数字名片.png" data-join-action download>保存名片 ↓</a>
-                    </figcaption>
-                </figure>
                 </div>
                 <div class="community-gallery-controls" hidden>
                     <button type="button" class="community-gallery-arrow" data-community-prev aria-label="上一张">←</button>
@@ -247,7 +248,7 @@
                 <a class="community-primary-link" href="https://renezhang.fun/club/">看看群友在做什么 →</a>
                 <a class="community-replay-link" href="https://renezhang.fun/club/#screening">看最近一场回放 ↗</a>
                 <a class="community-replay-link" href="/club/about.html">认识小镇 ↗</a>
-                <a data-home-invite data-join-action class="community-replay-link" href="/club/assets/Renee数字名片.png" target="_blank" rel="noopener noreferrer">联系 Renee 入群 ↗</a>
+                <a data-home-invite data-group-url data-join-action class="community-replay-link" href="/club/assets/wechat-group-09-20261221.png" target="_blank" rel="noopener noreferrer">九群二维码 ↗</a>
             </div>
         </div>
     </section>
