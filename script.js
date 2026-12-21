@@ -23,12 +23,7 @@ const translations = {
         "打开同行 Tongxing 苏客松演示作品": "Open the Tongxing SuKesong demo",
         "苏客松 · 信达生物命题：医药代表 AI 陪练、品牌内容迭代和患者健康陪伴，三个课题接在同一个演示产品里。": "A SuKesong project for Innovent: AI roleplay for medical representatives, brand content iteration and patient health support, connected in one demo product.",
         '小镇': 'Community',
-        'Renee AI交流 · 八群': 'Renee AI Community · Group 8',
-        '扫码加入八群 ↗': 'Join WeChat group 8 ↗',
-        '加入八群，一起交流': 'Join the conversation',
-        '群二维码 · 11月7日前有效': 'Group QR · Valid before Nov 7',
-        '保存八群二维码 ↓': 'Save group QR code ↓',
-        'Renee AI交流八群二维码，11月7日前有效': 'Renee AI community group 8 QR code, valid before Nov 7',
+        '认识小镇 ↗': 'About the community ↗',
         '我发起的社群 · 群友小镇（2000+人）': 'The Community I Host · Renee & Friends (2,000+ members)',
         '看看 AI 在不同人的工作和生活里，怎样真正用起来。': 'See how people put AI to work in their own lives and industries.',
         '2026 年 9 月，一场和张咋啦的直播对谈后，我认识了一群来自不同行业、正在尝试用 AI 解决实际问题的朋友。我们从微信群里的交流，慢慢走到了带着作品、直接投屏的行业分享会。': 'After a livestream with Zara in September 2026, I met people from different industries trying to solve real problems with AI. Conversations in our WeChat groups grew into cross-industry gatherings where we share our screens and show what we have built.',
@@ -365,7 +360,7 @@ function translateTextNodes(root = document.body) {
     const walker = document.createTreeWalker(root, NodeFilter.SHOW_TEXT, {
         acceptNode(node) {
             const parent = node.parentElement;
-            if (!parent || ['SCRIPT', 'STYLE', 'NOSCRIPT', 'SVG'].includes(parent.tagName)) {
+            if (!parent || parent.closest('.community-work-qr, [data-home-invite]') || ['SCRIPT', 'STYLE', 'NOSCRIPT', 'SVG'].includes(parent.tagName)) {
                 return NodeFilter.FILTER_REJECT;
             }
             return normalizeText(node.nodeValue) ? NodeFilter.FILTER_ACCEPT : NodeFilter.FILTER_REJECT;

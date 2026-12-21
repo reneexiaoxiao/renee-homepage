@@ -273,8 +273,10 @@
 .community-work-qr .community-work-link {
     height: min(360px, 44svh);
     aspect-ratio: auto;
-    background: #1f1f1f;
+    background: #fafafa;
 }
 .community-work-qr figcaption {
     min-height: 0;
 }
+
+.community-work-qr img { object-fit: contain; height: 100%; width: 100%; }

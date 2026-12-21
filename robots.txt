@@ -1,0 +1,6 @@
+User-agent: *
+Disallow: /club/api/
+Disallow: /club/host.html
+Disallow: /_sources/
+Disallow: /mingxing-online/internal/
+Sitemap: https://renezhang.fun/sitemap.xml
