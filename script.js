@@ -232,19 +232,19 @@ const translations = {
         '生长': 'Growth',
         '把未完成也留在这里': 'Leave the Unfinished Here',
         '文章、项目和新的问题会继续长出来，后面的相遇里也会有新的展开。': 'Essays, projects, and new questions will keep growing here, with more to unfold in future encounters.',
-        '把四年企业 AI 落地经验带进消费业务的战略现场，让人的判断成为 AI 可以放大的杠杆。': 'Bringing four years of enterprise AI experience into consumer strategy—so human judgment can become the leverage AI amplifies.',
+        '在新茶饮行业做 AI 应用，也给自己做日常用得上的小工具。': 'I build AI tools for the tea business and for my own day-to-day work.',
         '“自己才是最值得训练的大模型。如切如磋，如琢如磨。”': '“The model most worth training is yourself. Cut, polish, and refine—again and again.”',
-        '古茗战略部': 'Guming · Strategy',
+        '古茗 AI 应用创新部负责人': 'Head of AI Application Innovation at Guming',
         '战略 × AI 落地': 'Strategy × AI in Practice',
         '个人 OS 实践者': 'Personal OS Builder',
         '读最新思考': 'Explore Field Notes',
         '链接交流': 'Connect',
         '战略判断 × AI 执行杠杆 × 个人 OS': 'Strategic Judgment × AI Leverage × Personal OS',
-        '古茗战略部 × 新茶饮 × 消费产业': 'Guming Strategy × Tea Beverages × Consumer Industry',
+        '古茗 AI 应用创新部 × 新茶饮': 'AI Application Innovation at Guming × Tea Beverages',
         '企业 AI 应用落地分享': 'Enterprise AI Talks',
-        '古茗 · 战略部': 'Guming · Strategy',
+        '古茗 · AI 应用创新部': 'Guming · AI Application Innovation',
         '2026.07 - 至今': '2026.07 - Present',
-        '从跨企业推动 AI 落地，走进消费业务内部做战略研究与问题解决。当前围绕新茶饮与消费产业形成判断，并探索如何让 AI 成为判断之后更快、更可复用的执行杠杆。': 'After four years advising across companies, I moved inside a consumer business to stay closer to its questions over time. I now study the tea beverage and broader consumer landscape, while exploring how AI can turn sound judgment into faster, more reusable action.',
+        '我负责古茗 AI 应用创新部。我们和业务同事一起梳理日常工作，找出哪些环节适合用 AI，先做出能试用的版本，再跟着一线反馈改。': 'I lead the AI Application Innovation Department at Guming. We work with colleagues to see where AI could help, build a first version and refine it with feedback from the people using it.',
         '新茶饮与消费产业': 'Tea Beverages and Consumer Industry',
         '战略研究': 'Strategic Research',
         '判断力 × AI 杠杆': 'Judgment × AI Leverage',
@@ -252,11 +252,11 @@ const translations = {
         '杭州': 'Hangzhou',
         '进行中': 'In Progress',
         '古茗': 'Guming',
-        '战略部': 'Strategy',
-        '从跨企业落地，走进一个真实消费业务的战略现场': 'From Cross-Company AI Delivery to the Strategic Reality of One Consumer Business',
+        'AI 应用创新部': 'AI Application Innovation',
+        '从企业顾问到古茗，和业务同事一起做 AI 应用': 'From consulting to building AI tools at Guming',
         '这一次，我选择把观察的距离拉近：长期浸入一个真实业务，先理解问题、形成判断，再让 AI 帮助执行。': 'This time, I chose to get closer to the work: stay with one operating business, understand the question, form a view, and then use AI to support execution.',
         '新的现场': 'New Context',
-        '现居杭州，在古茗战略部围绕新茶饮与消费产业做战略研究与问题解决，持续形成自己的行业判断。': 'Now based in Hangzhou, I work in Guming Strategy on questions across tea beverages and the wider consumer industry, continuously sharpening my own point of view.',
+        '现居杭州，任古茗 AI 应用创新部负责人，关注新茶饮和消费行业，也研究 AI 在具体业务中的用法。': 'I live in Hangzhou and lead AI Application Innovation at Guming. I follow the tea and consumer industries and explore how AI fits into everyday operations.',
         '探索方向': 'What I Am Exploring',
         '不把 AI 当作判断的替代品，而是把它接在判断之后，让研究、表达与执行变得更快、更可复用。': 'I do not treat AI as a replacement for judgment. I place it after judgment, making research, expression, and execution faster and more reusable.',
         '上一段经历': 'Previous Chapter',
@@ -324,7 +324,7 @@ const translations = {
 };
 
 const htmlTranslations = {
-    '.about-intro': 'Hi, I’m Renee Zhang, now based in Hangzhou and working in <strong>Strategy at Guming</strong>. In the summer of 2026, I moved from an enterprise efficiency consulting role at ByteDance’s Feishu into a consumer business. Over the previous four years, I helped 30+ enterprises move AI from ideas into real workflows. Today, I bring that cross-industry experience into a new strategic context, studying the tea beverage and broader consumer landscape while exploring how AI can turn sound judgment into action.',
+    '.about-intro': 'Hi, I’m Renee Zhang. I live in Hangzhou and lead <strong>AI Application Innovation at Guming</strong>. In four years as a consultant at Feishu, I helped more than 30 companies use AI in their daily work. I joined Guming in the summer of 2026. Now I work with colleagues to pick problems worth solving, build tools and see how they hold up on the front line.',
     '.about-quote': 'The move changed more than my company and city. It changed the distance between me and the problems I work on: from supporting many clients to staying with one operating business over time; from responding to individual requests to understanding the underlying question, forming a view, and setting execution in motion. It has made one thing especially clear—<strong>I am at my best when I can understand a complex problem, make a choice, and help turn it into action.</strong>',
     '.about-mission': 'Ever since an exchange program at UC Berkeley, I have kept asking myself: in an age when AI can do almost anything, what do I still insist on doing myself? My answer remains the same: digest ideas, connect them in my own mind, and write down what I truly think. That question became the foundation of my long-running <strong>#Learn&amp;Digest</strong> practice.',
     '.about-belief': 'More recently, I have become convinced that building a durable personal operating system matters more than chasing every new tool. The goal is to turn experience, standards, and taste into reusable context that compounds over time. <strong>The stronger AI becomes, the more carefully we need to protect our judgment—and the more we need real conversations with real people.</strong> If you are thinking about strategy, AI, or your own personal OS, I would be glad to connect.'
@@ -391,8 +391,8 @@ function applyLanguageMeta() {
         metaDescription.setAttribute(
             'content',
             currentLanguage === 'en'
-                ? 'Renee Zhang is based in Hangzhou and works in Strategy at Guming after helping 30+ enterprises move AI from ideas into real workflows at ByteDance’s Feishu.'
-                : '张岚焱（Renee），现居杭州、就职于古茗战略部，曾在字节跳动飞书推动 30+ 家企业的 AI 应用落地。持续记录战略判断、个人 OS、公开分享与 AI 项目。'
+                ? 'Renee Zhang leads AI Application Innovation at Guming in Hangzhou. Previously at Feishu, she helped over 30 companies put AI to work. She writes about strategy, applied AI and her personal OS.'
+                : '张岚焱（Renee），古茗 AI 应用创新部负责人，现居杭州。曾在字节跳动飞书帮助 30 多家企业将 AI 用到实际工作中。在这里记录战略研究、企业 AI 实践和个人 OS。'
         );
     }
 }
