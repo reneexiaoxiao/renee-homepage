@@ -2102,6 +2102,24 @@ const speakingGalleryData = [
 
 const thinkingData = [
     {
+        id: 'eighty-seconds-or-half-a-month',
+        status: 'live',
+        statusLabel: '对谈手记',
+        statusLabelEn: 'Conversation',
+        title: '我考了 AI 一道题，它花了 80 秒，还是半个月？',
+        titleEn: 'I Gave AI a Test. Did It Take 80 Seconds or Half a Month?',
+        desc: '群里有人问大睡理论。其实我心里有一套看法，但我突然想考考你，你觉得我会怎么看大睡理论？',
+        descEn: 'Someone in the group asked about the “Great Sleep” theory. I already have an opinion, but I suddenly want to test you: what do you think I make of it?',
+        date: '2026-12-29',
+        format: '2026.12.29 / 思考手记',
+        formatEn: '2026.12.29 / Field Note',
+        topics: ['大睡理论', '日课', 'Personal Agent'],
+        topicsEn: ['Great Sleep', 'Daily Reflection', 'Personal Agent'],
+        href: '/thoughts/eighty-seconds-or-half-a-month/',
+        cta: '阅读全文',
+        ctaEn: 'Read in Chinese'
+    },
+    {
         id: "interfaces-generated-for-the-task",
         status: 'live',
         statusLabel: '短手记',
